@@ -5,6 +5,12 @@ Latest OSU is always available through: <https://www.xbox.com/xboxone/osu1>
 ## [2026](https://support.xbox.com/en-US/help/hardware-network/settings-updates/whats-new-xbox-one-system-updates)
 | version | GUID | build_tag | date | download (MS) | download (archive) | notes |
 |---------|------|-----------|------|---------------|--------------------|-------|
+| 10\.0.26100.9691 | 5a502735-fa7e-4bdf-821c-26208e67163e | xb_flt_2610ge.261201-2200 | 2026-12-09 | [Microsoft](https://download.microsoft.com/download/f2fa71a2-6882-4c05-8b9b-58af62206307/OSU1.zip) | n/a | December 2026 OS |
+| 10\.0.26100.9662 | d6c46f1d-5c7c-4e55-8603-a1015401a1b3 | xb_flt_2610ge.261104-2200 | 2026-11-11 | [Microsoft](https://download.microsoft.com/download/524a2f3b-271e-42a2-befe-913d3cc76c0e/OSU1.zip) | n/a | November 2026 OS |
+| 10\.0.26100.9647 | a21ed4bf-ba48-49de-a23c-4b23579700ab | xb_flt_2610ge.261021-2200 | 2026-10-28 | [Microsoft](https://download.microsoft.com/download/fce09337-57fe-457c-a0b9-0cdf58232b74/OSU1.zip) | n/a | October 2026 OS |
+| 10\.0.26100.9445 | 8864e6a6-d681-4ae5-bd75-5980c661b4d7 | xb_flt_2608ge.260927-0830 | 2026-10-07 | [Microsoft](https://download.microsoft.com/download/783cedcf-a786-47b4-a64d-61ea745cfe65/OSU1.zip) | n/a | October 2026 OS |
+| 10\.0.26100.9438 | 52318458-665b-4e78-96a0-8d4bc55907c6 | xb_flt_2608ge.260902-1030 | 2026-09-22 | [Microsoft](https://download.microsoft.com/download/26d3eb80-f1c7-4c3c-8bfb-c1851d2f66ec/OSU1.zip) | n/a | September 2026 OS |
+| 10\.0.26100.9426 | 86355345-a020-478f-b6f9-fc56282ffd20 | xb_flt_2608ge.260805-2200 | 2026-08-12 | [Microsoft](https://download.microsoft.com/download/117b9832-42af-48c0-9860-d47a634ade43/OSU1.zip) | n/a | August 2026 OS |
 | 10\.0.26100.8866 | 768374b8-9ea3-4098-93ee-9e5ef01d7c6a | xb_flt_2607ge.260630-2200 | 2026-07-15 | [Microsoft](https://download.microsoft.com/download/3c8e3aec-d059-44a2-9525-326a20e33bf2/OSU1.zip) | n/a | July 2026 OS, SystemOS Privilege Escalation  |
 | 10\.0.26100.8569 | 05f64db7-6529-477d-a55b-be484ff87443 | xb_flt_2606ge.260626-1430 | 2026-06-30 | [Microsoft](https://download.microsoft.com/download/83eef2b2-79b7-4667-a897-7ba046ce0ef5/OSU1.zip) | n/a | July 2026 OS |
 | 10\.0.26100.8561 | 05f64db7-6529-477d-a55b-be484ff87443 | xb_flt_2606ge.260609-2200 | 2026-06-12 | [Microsoft](https://download.microsoft.com/download/528854b0-710d-41ba-a186-3cfc1356b2ba/OSU1.zip) | n/a | June 2026 OS |
