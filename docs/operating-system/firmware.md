@@ -6,30 +6,31 @@ Latest OSU is always available through: <https://www.xbox.com/xboxone/osu1>
 | version | GUID | build_tag | date | download (MS) | download (archive) | notes |
 |---------|------|-----------|------|---------------|--------------------|-------|
 | 10\.0.26100.9691 | 5a502735-fa7e-4bdf-821c-26208e67163e | xb_flt_2610ge.261201-2200 | 2026-12-09 | [Microsoft](https://download.microsoft.com/download/f2fa71a2-6882-4c05-8b9b-58af62206307/OSU1.zip) | n/a | December 2026 OS |
-| 10\.0.26100.9662 | d6c46f1d-5c7c-4e55-8603-a1015401a1b3 | xb_flt_2610ge.261104-2200 | 2026-11-11 | [Microsoft](https://download.microsoft.com/download/524a2f3b-271e-42a2-befe-913d3cc76c0e/OSU1.zip) | n/a | November 2026 OS |
+| 10\.0.26100.9662 | d6c46f1d-5c7c-4e55-8603-a1015401a1b3 | xb_flt_2610ge.261104-2200 | 2026-11-11 | [Microsoft](https://download.microsoft.com/download/524a2f3b-271e-42a2-befe-913d3cc76c0e/OSU1.zip) | [archive.org](https://archive.org/download/microsoft-xbox-osu1-10-0-26100-9662-2585b5c08fe8/OSU1.zip) | November 2026 OS |
 | 10\.0.26100.9647 | a21ed4bf-ba48-49de-a23c-4b23579700ab | xb_flt_2610ge.261021-2200 | 2026-10-28 | [Microsoft](https://download.microsoft.com/download/fce09337-57fe-457c-a0b9-0cdf58232b74/OSU1.zip) | n/a | October 2026 OS |
 | 10\.0.26100.9445 | 8864e6a6-d681-4ae5-bd75-5980c661b4d7 | xb_flt_2608ge.260927-0830 | 2026-10-07 | [Microsoft](https://download.microsoft.com/download/783cedcf-a786-47b4-a64d-61ea745cfe65/OSU1.zip) | n/a | October 2026 OS |
 | 10\.0.26100.9438 | 52318458-665b-4e78-96a0-8d4bc55907c6 | xb_flt_2608ge.260902-1030 | 2026-09-22 | [Microsoft](https://download.microsoft.com/download/26d3eb80-f1c7-4c3c-8bfb-c1851d2f66ec/OSU1.zip) | n/a | September 2026 OS |
 | 10\.0.26100.9426 | 86355345-a020-478f-b6f9-fc56282ffd20 | xb_flt_2608ge.260805-2200 | 2026-08-12 | [Microsoft](https://download.microsoft.com/download/117b9832-42af-48c0-9860-d47a634ade43/OSU1.zip) | n/a | August 2026 OS |
-| 10\.0.26100.8866 | 768374b8-9ea3-4098-93ee-9e5ef01d7c6a | xb_flt_2607ge.260630-2200 | 2026-07-15 | [Microsoft](https://download.microsoft.com/download/3c8e3aec-d059-44a2-9525-326a20e33bf2/OSU1.zip) | n/a | July 2026 OS, SystemOS Privilege Escalation  |
-| 10\.0.26100.8569 | 05f64db7-6529-477d-a55b-be484ff87443 | xb_flt_2606ge.260626-1430 | 2026-06-30 | [Microsoft](https://download.microsoft.com/download/83eef2b2-79b7-4667-a897-7ba046ce0ef5/OSU1.zip) | n/a | July 2026 OS |
+| 10\.0.26100.8866 | 90c5188f-7f3f-41b6-afa9-cf09b2741e4e | xb_flt_2607ge.260630-2200 | 2026-07-15 | [Microsoft](https://download.microsoft.com/download/3c8e3aec-d059-44a2-9525-326a20e33bf2/OSU1.zip) | n/a | July 2026 OS, SystemOS Privilege Escalation  |
+| 10\.0.26100.8569 | n/a | xb_flt_2606ge.260626-1430 | 2026-06-30 | [Microsoft](https://download.microsoft.com/download/83eef2b2-79b7-4667-a897-7ba046ce0ef5/OSU1.zip) | n/a | July 2026 OS |
 | 10\.0.26100.8561 | 05f64db7-6529-477d-a55b-be484ff87443 | xb_flt_2606ge.260609-2200 | 2026-06-12 | [Microsoft](https://download.microsoft.com/download/528854b0-710d-41ba-a186-3cfc1356b2ba/OSU1.zip) | n/a | June 2026 OS |
 | 10\.0.26100.8556 | e28e4244-a710-4d46-ba72-44717b7dee6b | xb_flt_2606ge.260604-2200 | 2026-06-10 | [Microsoft](https://download.microsoft.com/download/bbbd3c5e-f4ca-42ec-a88b-d6680ef2058b/OSU1.zip) | n/a | June 2026 OS |
 | 10\.0.26100.8064 | d77e5fff-2fd0-4827-8526-a7edab49737d | xb_flt_2605ge.260429-2200 | 2026-05-06 | [Microsoft](https://download.microsoft.com/download/2ca5fdb5-8a0b-4054-af13-3b9aea0ca3b3/OSU1.zip) | n/a | May 2026 OS |
 | 10\.0.26100.7815 | n/A | xb_flt_2604ge.260414-2200 | 2026-04-21 | [Microsoft](https://download.microsoft.com/download/99f89310-4a4f-42a0-9c5e-2287d8435fc6/OSU1.zip) | n/a | April 2026 OS |
-| 10\.0.26100.7807 | n/A | xb_flt_2604ge.260406-2200 | 2026-04-15 | [Microsoft](https://download.microsoft.com/download/a38bc834-5cfe-4601-aefe-0f55cdc01bd5/OSU1.zip) | n/a | April 2026 OS |
+| 10\.0.26100.7812 | n/a | n/a | n/a | [Microsoft](https://download.microsoft.com/download/a38bc834-5cfe-4601-aefe-0f55cdc01bd5/OSU1.zip) | n/a | April 2026 OS |
+| 10\.0.26100.7807 | n/A | xb_flt_2604ge.260406-2200 | 2026-04-15 | n/a | n/a | April 2026 OS |
 | 10\.0.26100.7018 | 4906d51b-6d8b-480c-ad81-49b7d6eb637f | xb_flt_2602ge.260318-1945 | 2026-03-24 | [Microsoft](https://download.microsoft.com/download/e3b50dbc-bc0f-4295-9521-6ce163307115/OSU1.zip) | n/a | March 2026 OS |
 | 10\.0.26100.7010 | c77d810b-3852-4653-9faf-70f0c2b04764 | xb_flt_2602ge.260212-1010 | 2026-02-18 | [Microsoft](https://download.microsoft.com/download/b96c4b48-e2b5-44d8-9438-c09bc0ed5340/OSU1.zip) | n/a | February 2026 OS |
 
 ## [2025](https://support.xbox.com/en-US/help/hardware-network/settings-updates/system-updates-2025)
 | version | GUID | build_tag | date | download (MS) | download (archive) | notes |
 |---------|------|-----------|------|---------------|--------------------|-------|
-| 10\.0.26100.6214 | n/a | xb_flt_2510ge.251125-1545 | 2025-12-03 | n/a | n/a | December 2025 OS  |
+| 10\.0.26100.6214 | 768374b8-9ea3-4098-93ee-9e5ef01d7c6a | xb_flt_2510ge.251125-1545 | 2025-12-03 | [Microsoft](https://download.microsoft.com/download/482dbc0f-3cf2-4249-8d76-d0119ec9d567/OSU1.zip) | n/a | December 2025 OS  |
 | 10\.0.26100.6194 | n/a | xb_flt_2510ge.251105-2200 | 2025-11-12 | n/a | n/a | November 2025 OS  |
 | 10\.0.26100.6171 | n/a | xb_flt_2510ge.251016-1435 | 2025-10-22 | n/a | n/a | October 2025 OS  |
 | 10\.0.26100.5735 | n/a | xb_flt_2509ge.250930-2000 | 2025-10-09 | n/a | n/a | October 2025 OS  |
 | 10\.0.26100.5730 | n/a | xb_flt_2509ge.250918-1615 | 2025-09-23 | n/a | n/a | September 2025 OS  |
-| 10\.0.26100.5362 | n/a | xb_flt_2508ge.250807-1745 | 2025-08-13 | n/a | n/a | August 2025 OS  |
+| 10\.0.26100.5362 | n/a | xb_flt_2508ge.250807-1745 | 2025-08-13 | [Microsoft](https://download.microsoft.com/download/d7dca45c-1f5d-45d0-9640-d2f6f8709267/OSU1.zip) | n/a | August 2025 OS  |
 | 10\.0.26100.4857 | n/a | xb_flt_2506ge.250702-1500 | 2025-07-07 | n/a | n/a | July 2025 OS  |
 | 10\.0.26100.4855 | 18955c3f-2a13-41f1-b1fd-be53767b8e37 | xb_flt_2506ge.250612-1215 | 2025-06-19 | [Microsoft](https://download.microsoft.com/download/0be2ee12-ca7f-4849-9f96-9555136ee5d9/OSU1.zip)       | n/a | June 2025 OS  |
 | 10\.0.26100.4026 | b381321f-b355-4bd6-a33d-e01654b79b0a | xb_flt_2504ge.250423-1700 | 2025-04-28 | [Microsoft](https://download.microsoft.com/download/ad1691a8-77fd-4418-b3dc-1d20954c0a08/OSU1.zip)       | n/a | April 2025 OS |
@@ -67,7 +68,7 @@ Latest OSU is always available through: <https://www.xbox.com/xboxone/osu1>
 | 10\.0.25398.2917 | n/a | xb_flt_2311zn.231115-1800 | 2023-11-29 | n/a | n/a | November 2023 OS |
 | 10\.0.25398.2821 | n/a | xb_flt_2310zn.231018-2200 | 2023-10-25 | n/a | n/a | October 2023 OS |
 | 10\.0.25398.2538 | n/a  | n/a | 2023-10-19 | [Microsoft](https://download.microsoft.com/download/1/d/d/1dd3f392-84d8-48ed-915e-388b47fa565e/OSU1.zip) | n/a | October 2023 OS |
-| 10\.0.25398.2266 | n/a | xb_flt_2309zn.231010-1055 | 2023-10-16 | n/a | n/a | October 2023 OS |
+| 10\.0.25398.2266 | n/a | xb_flt_2309zn.231010-1055 | 2023-10-16 | [Microsoft](https://download.microsoft.com/download/0/7/3/073facb9-c2fe-436b-9fe5-d554d075b0d9/OSU1.zip) | n/a | October 2023 OS |
 | 10\.0.25398.2258 | n/a | xb_flt_2309zn.230918-2000 | 2023-09-27 | n/a | n/a | September 2023 OS |
 | 10\.0.25398.1762 | n/a | xb_flt_2308zn.230831-1430 | 2023-09-06 | n/a | n/a | September 2023 OS |
 | 10\.0.25398.1648 | 46ce55ee-f274-472f-944c-12058332ea2f | n/a | n/a | n/a | n/a | n/a |
@@ -90,7 +91,7 @@ Latest OSU is always available through: <https://www.xbox.com/xboxone/osu1>
 | version | GUID | build_tag | date | download (MS) | download (archive) | notes |
 |---------|------|-----------|------|---------------|--------------------|-------|
 | 10\.0.22621.2864 | 77e8be7b-822f-4e00-9652-d1a20d910c1e | 10\.0.22621.2864 (xb_flt_2211ni.221130-1745) | 2022-12-06 | [Microsoft](https://download.microsoft.com/download/b/1/c/b1c09b2b-492a-4fac-9a74-bc88337b6212/OSU1.zip) | n/a | n/a |
-| 10\.0.22621.2859 | 9bd85430-501a-4d55-9507-2a1d87ef6666 | 10\.0.22621.2859 (xb_flt_2211ni.221115-2145) | 2022-11-22 | [Microsoft](https://download.microsoft.com/download/a/7/6/a7651f1c-b04b-4cb7-b42b-d1a376c610f3/OSU1.zip) | n/a | n/a |
+| 10\.0.22621.2859 | 9bd85430-501a-4d55-9507-2a1d87ef6666 | 10\.0.22621.2859 (xb_flt_2211ni.221115-2145) | 2022-11-22 | n/a | n/a | n/a |
 | 10\.0.22621.2858 | a88ad400-4c86-4562-856e-287bb341f876 | 10\.0.22621.2858 (xb_flt_2211ni.221110-2020) | 2022-11-16 | n/a | n/a | n/a |
 | 10\.0.22621.2488 | 00dd1d24-1e72-4e98-94fb-0b3eafa5a258 | 10\.0.22621.2488 (xb_flt_2210ni.221026-1300) | 2022-11-01 | n/a | n/a | n/a |
 | 10\.0.22621.2486 | 2722aa97-66a5-438b-b59f-2bd08b71634e | 10\.0.22621.2486 (xb_flt_2210ni.221014-1030) | 2022-10-19 | n/a | n/a | n/a |
@@ -124,11 +125,11 @@ Latest OSU is always available through: <https://www.xbox.com/xboxone/osu1>
 | 10\.0.19041.7771 | n/a | 10\.0.19041.7771 (xb_flt_2105vb.210506-2030) / Shell version: 2105.0.2105.3001 | 2021-05-11 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2021/10.0.19041.7771%20%28xb_flt_2105vb.210506-2030%29.zip) | n/a |
 | 10\.0.19041.7339 | 05bfa21b-b6d7-4fb7-a8c9-2eb99ca66921 | 10\.0.19041.7339 (xb_flt_2104vb.210423-1615) / Shell version: 2104.1.2104.14002 | 2021-04-26 | n/a | n/a | n/a |
 | 10\.0.19041.7338 | n/a | 10\.0.19041.7338 (xb_flt_2104vb.210408-2130) / Shell version: 2104.0.2104.8001 | 2021-04-19 | n/a | n/a | n/a |
-| 10\.0.19041.6737 | 31cedb80-46ab-407b-b277-1c67bd056f4c | 10\.0.19041.6737 (xb_flt_2103vb.210304-1945) / Shell version: 2103.0.2103.4001 | 2021-03-15 | n/a | n/a | n/a |
+| 10\.0.19041.6737 | 31cedb80-46ab-407b-b277-1c67bd056f4c | 10\.0.19041.6737 (xb_flt_2103vb.210304-1945) / Shell version: 2103.0.2103.4001 | 2021-03-15 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2021/10.0.19041.6736%20%28xb_flt_2103vb.210303-1700%29.zip) | n/a |
 | 10\.0.19041.6736 | b5904b1c-1320-4208-b22d-abacc7b90423 | 10\.0.19041.6736 (xb_flt_2103vb.210303-1700) / Shell version: 2103.0.2103.3001 | 2021-03-09 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2021/10.0.19041.6736%20%28xb_flt_2103vb.210303-1700%29.zip) | n/a |
 | 10\.0.19041.6288 | afaf9289-dc86-45ab-9515-02554081a1e8 | 10\.0.19041.6288 (XB_FLT_2102VB.210218-1230) / Shell version: 2102.1.2102.6001 | 2021-02-22 | n/a | n/a | n/a |
 | 10\.0.19041.6287 | n/a | 10\.0.19041.6287 (xb_flt_2102vb.210205-1815) / Shell version: 2102.0.2102.2001 | 2021-02-09 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2021/10.0.19041.6287%20%28xb_flt_2102vb.210205-1815%29.zip) | n/a |
-| 10\.0.19041.5496 | n/a | 10\.0.19041.5496 (rs_xbox_release_2011.210105.1930) / Shell version: 2011.1.2012.11004 | 2021-01-25 | n/a | n/a | n/a |
+| 10\.0.19041.5496 | n/a | 10\.0.19041.5496 (rs_xbox_release_2011.210105.1930) / Shell version: 2011.1.2012.11004 | 2021-01-25 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2021/10.0.19041.5496%20%28rs_xbox_release_2011.210105-1930%29.zip) | n/a |
 | 10\.0.19041.5496 | ec5b59ca-2318-4290-9bdf-9bf9d69e0249 | 10\.0.19041.5496 (rs_xbox_release_2011.210105-1930) | 2021-01-11 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2021/10.0.19041.5496%20%28rs_xbox_release_2011.210105-1930%29.zip) | n/a |
 
 ## [2020](https://support.xbox.com/en-US/help/hardware-network/settings-updates/system-updates-2020)
@@ -186,6 +187,7 @@ Latest OSU is always available through: <https://www.xbox.com/xboxone/osu1>
 | version | GUID | build_tag | date | download (MS) | download (archive) | notes |
 |---------|------|-----------|------|---------------|--------------------|-------|
 | 10\.0.16299.4037 | d53279da-3c2a-4de7-9f7b-9808ecb32c87 | 10\.0.16299.4037 (rs3_release_xbox_dev_1711.171110-1615) | 2017-11-16 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2017/10.0.16299.4037%20%28rs3_release_xbox_dev_1711.171110-1615%29.zip) | n/a |
+| 10\.0.16299.3036 | n/a | 10\.0.16299.3036 (rs3_xbox_rel_1710.171020-1745) | n/a | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2017/10.0.16299.3036%20%28rs3_xbox_rel_1710.171020-1745%29.zip) | n/a |
 | 10\.0.16299.3031 | 983a7a3c-76b4-4c7a-a066-7a00044aca49 | 16299\.3031 (rs3_release_xbox_dev_1710.171012-1520) | 2017-10-16 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2017/10.0.16299.3031%20%28rs3_release_xbox_dev_1710.171012-1520%29.zip) | n/a |
 | 10\.0.15063.4103 | 48fa1fa0-a77d-4137-85dd-2121cd127639 | 10\.0.15063.4103 (rs2_xbox_rel_1706.170830-1908) | 2017-09-06 | [Microsoft](https://download.microsoft.com/download/B/7/4/B74D3905-4097-4213-B287-12EB6BB3C318/OSU1.zip) | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2017/10.0.15063.4103%20%28rs2_xbox_rel_1706.170830-1908%29.zip) | n/a |
 | 10\.0.15063.4102 | 5d9581b5-a3ab-4536-b09f-afe16d9373eb | 10\.0.15063.4102 (rs2_xbox_rel_1706.170822-1237) | 2017-08-29 | n/a | n/a | n/a |
@@ -199,15 +201,15 @@ Latest OSU is always available through: <https://www.xbox.com/xboxone/osu1>
 
 | version | GUID | build_tag | date | download (MS) | download (archive) | notes |
 |---------|------|-----------|------|---------------|--------------------|-------|
-| 10\.0.14393.2152 | 7e2640ed-9c17-49bd-996b-14bad93cb9bd | 10\.0.14393.2152 (rs1_xbox_rel_1610 161208-1218) fre | 2016-12-14 | [Microsoft](https://download.microsoft.com/download/0/3/D/03D0853A-7AE3-4301-A15A-0A6655A1B658/OSU1.zip) | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2016/10.0.14393.2152%20%28rs1_xbox_rel_1610%20161208-1218%29%20fre.zip) | n/a |
+| 10\.0.14393.2152 | 7e2640ed-9c17-49bd-996b-14bad93cb9bd | 10\.0.14393.2152 (rs1_xbox_rel_1610 161208-1218) fre | 2016-12-14 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2016/10.0.14393.2152%20%28rs1_xbox_rel_1610%20161208-1218%29%20fre.zip) | n/a |
 | 10\.0.14393.2123 | 62f20c2d-f990-4657-a5fc-85865b394dad | 10\.0.14393.2123 (rs1_xbox_rel_1610 161105-1400) fre | 2016-11-10 | [Microsoft](https://download.microsoft.com/download/C/4/3/C43DA186-44A8-43C3-BCBD-9AA6DAEB9182/OSU1.zip) | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2016/10.0.14393.2123%20%28rs1_xbox_rel_1610%20161105-1400%29%20fre.zip) | n/a |
 | 10\.0.14393.1065 | cd55f59b-b801-4345-9ebc-a7c2fa739e4c | 10\.0.14393.1065 (rs1_xbox_rel_1608 160927-1900) fre | 2016-10-04 | [Microsoft](https://download.microsoft.com/download/3/E/9/3E9122E1-ECD6-4571-A0D5-D632F2C8C2A2/OSU1.zip) | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2016/10.0.14393.1065%20%28rs1_xbox_rel_1608%20160927-1900%29%20fre.zip) | n/a |
-| 10\.0.14393.1062 | a4c45326-a056-4497-aee9-6cfc74c12000 | 10\.0.14393.1062 (rs1_xbox_rel_1608 160916-1900) fre | 2016-09-23 | n/a | n/a | n/a |
+| 10\.0.14393.1062 | a4c45326-a056-4497-aee9-6cfc74c12000 | 10\.0.14393.1062 (rs1_xbox_rel_1608 160916-1900) fre | 2016-09-23 | [Microsoft](https://download.microsoft.com/download/C/E/A/CEAA7C80-E589-498A-822C-5DE1E0E5A1A7/OSU1.zip) | n/a | n/a |
 | 10\.0.14393.1058 | f194d123-dc16-4e27-b90e-95f69c91b015 | 10\.0.14393.1058 (rs1_xbox_rel_1608 160909-1900) fre | 2016-09-15 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2016/10.0.14393.1058%20%28rs1_xbox_rel_1608%20160909-1900%29%20fre.zip) | n/a |
 | 10\.0.14393.1045 | ad9abca6-4a45-4836-ba29-5c0a839afba2 | 10\.0.14393.1045 (rs1_xbox_rel_1608 160826-1142) fre | 2016-08-31 | [Microsoft](https://download.microsoft.com/download/0/3/D/03D0853A-7AE3-4301-A15A-0A6655A1B658/OSU1.zip) | n/a | n/a |
-| 10\.0.14393.1040 | b5d5f164-fe73-4251-8542-79cd09281c9f | 10\.0.14393.1040 (rs1_xbox_rel_1608.160816-1851) fre | 2016-08-19 | n/a | n/a | n/a |
+| 10\.0.14393.1040 | b5d5f164-fe73-4251-8542-79cd09281c9f | 10\.0.14393.1040 (rs1_xbox_rel_1608.160816-1851) fre | 2016-08-19 | [Microsoft](https://download.microsoft.com/download/1/9/8/198EA6D0-2AD9-4C60-8776-C8B856341815/OSU1.zip) | n/a | n/a |
 | 10\.0.14393.1027 | 605adb77-52ab-4469-8eca-45bd65bc2c8f | 10\.0.14393.1027 (rs1_xbox_rel_1608.160801-1743) fre | 2016-08-05 | [Microsoft](https://download.microsoft.com/download/0/3/5/03580689-30D8-49B2-AB9A-FCAF26E4B011/OSU1.zip) | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2016/10.0.14393.1027%20%28rs1_xbox_rel_1608.160801-1743%29%20fre.zip) | n/a |
-| 10\.0.14393.1018 | d1d5893a-49fa-48c9-bda4-d79bd086bc40 | 10\.0.14393.1018 (rs1_xbox_rel_1608.160725-1822) fre | 2016-07-30 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2016/10.0.14393.1018%20%28rs1_xbox_rel_1608.160725-1822%29%20fre.zip)
+| 10\.0.14393.1018 | d1d5893a-49fa-48c9-bda4-d79bd086bc40 | 10\.0.14393.1018 (rs1_xbox_rel_1608.160725-1822) fre | 2016-07-30 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2016/10.0.14393.1018%20%28rs1_xbox_rel_1608.160725-1822%29%20fre.zip) | n/a |
 | 10\.0.14290.1014 | 9b73ee76-de2f-4624-b4ca-3974ee835240 | n/a |  | n/a |  | n/a |
 | 10\.0.10586.1202 | e85c5daa-9909-4100-a58b-cb64f0c67a56 | 10\.0.10586.1202 (th2_xbox_rel_1603.160420-1900) fre | 2016-04-27 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2016/10.0.10586.1202%20%28th2_xbox_rel_1603.160420-1900%29%20fre.zip) | n/a |
 | 10\.0.10586.1194 | 4eee3618-b547-44fe-bd1e-9fda23c9625f | 10\.0.10586.1194 (th2_xbox_rel_1603.160317-1900) fre | 2016-03-23 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2016/10.0.10586.1194%20%28th2_xbox_rel_1603.160317-1900%29%20fre.zip) | n/a |
@@ -221,7 +223,8 @@ Latest OSU is always available through: <https://www.xbox.com/xboxone/osu1>
 | 10\.0.10586.1024 | c3de85a7-4d26-4c96-920a-2e0c73439392 | 10\.0.10586.1024 (th2_xbox_rel_1510.151203-1909) fre | 2015-12-09 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2015/10.0.10586.1024%20%28th2_xbox_rel_1510.151203-1909%29%20fre.zip) | n/a |
 | 10\.0.10586.1016 | 9505e7c0-77ba-47eb-9893-372ba55c8289 | 10\.0.10586.1016 (th2_xbox_rel_1510.151118-2147) fre | 2015-11-23 | n/a | n/a | n/a |
 | 10\.0.10586.1006 | 17d4bde3-025c-4c32-8ed0-c7e49517e758 | 10\.0.10586.1006 (th2_xbox_rel_1510.151107-2322) fre | 2015-11-12 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2015/10.0.10586.1006%20%28th2_xbox_rel_1510.151107-2322%29%20fre.zip) | n/a |
-| 6\.2.13329.0 | 5511e021-dad6-4067-8129-af5df48cc96a | 6\.2.13329.0 (xb_rel_1508.150825-1633) fre | 2015-09-09 | [Microsoft](http://download.microsoft.com/download/7/1/4/71468082-E2D1-4940-80C7-3658ECE52C7E/OSUDT1.zip) | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2015/6.2.13329.0%20%28xb_rel_1508.150825-1633%29%20fre.zip) | n/a |
+| 6\.2.13332.0 | n/a | n/a | n/a | [Microsoft](http://download.microsoft.com/download/7/1/4/71468082-E2D1-4940-80C7-3658ECE52C7E/OSUDT1.zip) | n/a | n/a |
+| 6\.2.13329.0 | 5511e021-dad6-4067-8129-af5df48cc96a | 6\.2.13329.0 (xb_rel_1508.150825-1633) fre | 2015-09-09 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2015/6.2.13329.0%20%28xb_rel_1508.150825-1633%29%20fre.zip) | n/a |
 | 6\.2.13326.0 | 818285df-2bde-4e21-a863-74c70b268479 | 6\.2.13326.0 (xb_rel_1508.150810-2029) fre | 2015-08-13 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2015/6.2.13326.0%20%28xb_rel_1508%2013326.0.150810-2029%29%20fre.zip) | n/a |
 | 6\.2.13194.0 | 8ece3274-aebb-4261-9397-dc393d9744ea | 6\.2.13194.0 (xb_rel_1507.150702-2154) fre | 2015-07-07 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2015/6.2.13194.0%20%28xb_rel_1507.150702-2154%29%20fre.zip) | n/a |
 | 6\.2.12998.0 | 89b3f9b7-db39-4b0a-a1e7-3861262a6d91 | 6\.2.12998.0 (xb_rel_1506.150601-2200) fre | 2015-06-05 | [Microsoft](http://download.microsoft.com/download/4/C/1/4C1B5FA8-6203-4E7D-AEDD-56F5416E6AE9/OSUDT1.zip) | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2015/6.2.12998.0%20%28xb_rel_1506.150601-2200%29%20fre.zip) | n/a |
@@ -255,4 +258,4 @@ Latest OSU is always available through: <https://www.xbox.com/xboxone/osu1>
 | 6\.2.10217.0 | 3b9075f5-1eb0-4804-abdd-b620131e629a | 6\.2.10217.0 (xb_rel_launch.131205-2200) | 2013-12-10 | [Microsoft](http://download.microsoft.com/download/0/E/6/0E637509-FC17-4C8B-9963-5754CBD6CF15/OSUDT1.zip) | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2013/6.2.10217.0%20%28xb_rel_launch.131205-2200%29.zip) | n/a |
 | 6\.2.10210.0 | c3d83805-ef85-485a-9a06-cbe7447e1cda | 6\.2.10210.0 (xb_rel_launch 131118-1159) | 2013-11-22 | [Microsoft](http://download.microsoft.com/download/D/7/6/D761CFA5-FD25-4A6E-A777-43DC15EC2945/OSUDT1.zip) | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2013/6.2.10210.0%20%28xb_rel_launch.131118-1159%29.zip) | n/a |
 | 6\.2.9781.0 | 33b9f587-b6db-404d-9311-54c347c65798 | 6\.2.9781.0 (xb_rel_flash1307.130829-1800) | 2013-08-29 | n/a | [archive.org](https://archive.org/download/xbox-one-system-update-archive/2013/6.2.9781.0%20%28xb_rel_flash1307.130829-1800%29.zip) | n/a |
-| 6\.2.9419.0 | 6\.2.9419.0.7212c988-2c9b-406e-8ee4-4ffe8cddc186 | n/a | n/a | n/a | n/a | n/a |
+| 6\.2.9419.0 | 7212c988-2c9b-406e-8ee4-4ffe8cddc186 | n/a | n/a | n/a | n/a | n/a |
